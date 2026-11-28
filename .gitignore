@@ -4,3 +4,5 @@ __pycache__/
 *.pyc
 venv/
 .DS_Store
+peterplansky/schedule.json
+peterplansky/schedule.json
