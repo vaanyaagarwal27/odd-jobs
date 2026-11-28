@@ -24,6 +24,10 @@
   a friend who read everything in AI overnight — what happened, what the
   new words mean, and why it matters to you
 
+- [🗓️ Peter](peterplansky) - A planner you text who texts you back:
+  a morning plan, an evening check-in, and skipped work that moves to
+  tomorrow instead of disappearing
+
 ## Quick start
 
 **1. Clone and enter the folder**
