@@ -2,13 +2,15 @@ import asyncio
 import os
 import sys
 from datetime import datetime
+from pathlib import Path
 from zoneinfo import ZoneInfo
 from dotenv import load_dotenv
 from groq import AsyncGroq
 from telegram import Update
 from telegram.ext import ApplicationBuilder, MessageHandler, ContextTypes, filters
 
-load_dotenv()
+BASE_DIR = Path(__file__).parent
+load_dotenv(BASE_DIR / ".env")
 
 def require_env(key):
     val = os.environ.get(key)
@@ -21,8 +23,8 @@ token   = require_env("TELEGRAM_BOT_TOKEN")
 chat_id = require_env("MY_CHAT_ID")
 groq_key = require_env("GROQ_API_KEY")
 
-with open("soul.md") as f: soul = f.read()
-with open("rules.md") as f: rules = f.read()
+with open(BASE_DIR / "soul.md") as f: soul = f.read()
+with open(BASE_DIR / "rules.md") as f: rules = f.read()
 system_prompt = soul + "\n\n" + rules
 
 MAX_HISTORY = 20
