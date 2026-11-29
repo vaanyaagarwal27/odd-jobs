@@ -1,9 +1,4 @@
 {
-  "https://deepmind.google/blog/introducing-gemini-4-hydrogen/": "2026-11-14",
-  "https://openai.com/index/introducing-chatgpt-wallet": "2026-11-14",
-  "https://github.com/ggml-org/ggml/releases/tag/v1.0.0": "2026-11-14",
-  "https://unsloth.ai/docs/models/qwen3.8": "2026-11-14",
-  "https://haddyalchaer.com/jepa": "2026-11-14",
   "https://simonwillison.net/2026/Nov/12/llm-gemini/": "2026-11-15",
   "https://github.com/Tthanh2k6/turbo-browser-mcp": "2026-11-15",
   "https://www.crissyfield.de/research/lovable-en/": "2026-11-15",
@@ -59,5 +54,7 @@
   "https://techstackups.com/articles/google-workspace-ai-agents-mcp/": "2026-11-27",
   "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/": "2026-11-27",
   "https://commandcode.ai/moat": "2026-11-27",
-  "https://research.google/blog/supercharging-transformer-residual-connections/": "2026-11-28"
+  "https://research.google/blog/supercharging-transformer-residual-connections/": "2026-11-28",
+  "https://xinyadu.github.io/blog/claude-code-sabotage.html": "2026-11-29",
+  "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/": "2026-11-29"
 }
