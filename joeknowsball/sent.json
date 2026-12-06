@@ -1,11 +1,4 @@
 {
-  "https://arxiv.org/abs/2611.21885": "2026-11-21",
-  "https://openai.com/index/combatting-adversarial-distillation": "2026-11-21",
-  "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/": "2026-11-21",
-  "https://www.masteringemacs.org/article/announcing-dreamcoder": "2026-11-21",
-  "https://simonwillison.net/2026/Nov/20/levent-alpoge/": "2026-11-21",
-  "https://simonwillison.net/2026/Nov/18/daniel-stenberg/": "2026-11-21",
-  "https://openai.com/business/learn/codex-security-plugin-demo": "2026-11-21",
   "https://simonwillison.net/2026/Nov/20/llm-gemini/": "2026-11-22",
   "https://www.pandex.io": "2026-11-22",
   "https://sgiannopoulos.github.io/blog/machine-code-programming/": "2026-11-22",
@@ -46,5 +39,11 @@
   "https://openai.com/index/how-we-measure-alignment": "2026-12-05",
   "https://spectrum.ieee.org/anthropic-ipo-security": "2026-12-05",
   "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier": "2026-12-05",
-  "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/": "2026-12-05"
+  "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/": "2026-12-05",
+  "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory": "2026-12-06",
+  "https://mistral.ai/products/vibe/": "2026-12-06",
+  "https://www.anthropic.com/news/joint-statement-cryptography": "2026-12-06",
+  "https://microsoft.ai/news/mai-transcribe-2-5/": "2026-12-06",
+  "https://simonwillison.net/2026/Dec/5/datasette-agent/": "2026-12-06",
+  "https://simonwillison.net/2026/Dec/5/datasette-llm/": "2026-12-06"
 }
