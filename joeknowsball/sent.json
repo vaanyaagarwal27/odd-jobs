@@ -1,11 +1,4 @@
 {
-  "https://simonwillison.net/2026/Nov/20/llm-gemini/": "2026-11-22",
-  "https://www.pandex.io": "2026-11-22",
-  "https://sgiannopoulos.github.io/blog/machine-code-programming/": "2026-11-22",
-  "https://github.com/ShinMegamiBoson/lookatmyquant": "2026-11-22",
-  "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/": "2026-11-22",
-  "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026": "2026-11-22",
-  "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens": "2026-11-22",
   "https://z.ai/blog/glm-5.4": "2026-11-24",
   "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF": "2026-11-24",
   "https://openai.com/index/perplexity-and-intelligence": "2026-11-24",
@@ -45,5 +38,10 @@
   "https://www.anthropic.com/news/joint-statement-cryptography": "2026-12-06",
   "https://microsoft.ai/news/mai-transcribe-2-5/": "2026-12-06",
   "https://simonwillison.net/2026/Dec/5/datasette-agent/": "2026-12-06",
-  "https://simonwillison.net/2026/Dec/5/datasette-llm/": "2026-12-06"
+  "https://simonwillison.net/2026/Dec/5/datasette-llm/": "2026-12-06",
+  "https://cohere.com/blog/transcribe-2": "2026-12-08",
+  "https://simonwillison.net/2026/Dec/7/transcribe-2/": "2026-12-08",
+  "https://www.theunwindai.com/p/make-your-website-searchable-by-ai-agents": "2026-12-08",
+  "https://simonwillison.net/2026/Dec/7/llm-ui-smells/": "2026-12-08",
+  "https://simonwillison.net/2026/Dec/7/llm/": "2026-12-08"
 }
