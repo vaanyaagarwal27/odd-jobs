@@ -1,17 +1,4 @@
 {
-  "https://z.ai/blog/glm-5.4": "2026-11-24",
-  "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF": "2026-11-24",
-  "https://openai.com/index/perplexity-and-intelligence": "2026-11-24",
-  "https://arxiv.org/abs/2602.20031": "2026-11-24",
-  "https://simonwillison.net/2026/Nov/24/datasette-charts/": "2026-11-24",
-  "https://simonwillison.net/2026/Nov/21/muru/": "2026-11-24",
-  "https://news.ycombinator.com/item?id=50634426": "2026-11-25",
-  "https://simonwillison.net/2026/Nov/23/glm-54/": "2026-11-25",
-  "https://simonwillison.net/2026/Nov/24/llm-inflection-points/": "2026-11-25",
-  "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being": "2026-11-25",
-  "https://noahbuilt.it/writing/qwen-on-5600-lambdas": "2026-11-25",
-  "https://prismml.com/news/bonsai-2-5-27b": "2026-11-25",
-  "https://simonwillison.net/2026/Nov/24/datasette-agent/": "2026-11-25",
   "https://techstackups.com/articles/google-workspace-ai-agents-mcp/": "2026-11-27",
   "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/": "2026-11-27",
   "https://commandcode.ai/moat": "2026-11-27",
@@ -43,5 +30,12 @@
   "https://simonwillison.net/2026/Dec/7/transcribe-2/": "2026-12-08",
   "https://www.theunwindai.com/p/make-your-website-searchable-by-ai-agents": "2026-12-08",
   "https://simonwillison.net/2026/Dec/7/llm-ui-smells/": "2026-12-08",
-  "https://simonwillison.net/2026/Dec/7/llm/": "2026-12-08"
+  "https://simonwillison.net/2026/Dec/7/llm/": "2026-12-08",
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/": "2026-12-11",
+  "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/": "2026-12-11",
+  "https://simonwillison.net/2026/Dec/9/running-local-llms/": "2026-12-11",
+  "https://simonwillison.net/2026/Dec/8/earshot/": "2026-12-11",
+  "https://twitter.com/echinaceous/status/2130878499208724658": "2026-12-11",
+  "https://openface.co/": "2026-12-11",
+  "https://simonwillison.net/2026/Dec/8/anthropic/": "2026-12-11"
 }
