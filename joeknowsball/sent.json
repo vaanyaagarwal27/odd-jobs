@@ -1,7 +1,4 @@
 {
-  "https://techstackups.com/articles/google-workspace-ai-agents-mcp/": "2026-11-27",
-  "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/": "2026-11-27",
-  "https://commandcode.ai/moat": "2026-11-27",
   "https://research.google/blog/supercharging-transformer-residual-connections/": "2026-11-28",
   "https://xinyadu.github.io/blog/claude-code-sabotage.html": "2026-11-29",
   "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/": "2026-11-29",
@@ -37,5 +34,9 @@
   "https://simonwillison.net/2026/Dec/8/earshot/": "2026-12-11",
   "https://twitter.com/echinaceous/status/2130878499208724658": "2026-12-11",
   "https://openface.co/": "2026-12-11",
-  "https://simonwillison.net/2026/Dec/8/anthropic/": "2026-12-11"
+  "https://simonwillison.net/2026/Dec/8/anthropic/": "2026-12-11",
+  "https://simonwillison.net/2026/Dec/11/gpt-63-astra/": "2026-12-12",
+  "https://simonwillison.net/2026/Dec/9/datasette-llama-server/": "2026-12-12",
+  "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/": "2026-12-12",
+  "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/": "2026-12-12"
 }
