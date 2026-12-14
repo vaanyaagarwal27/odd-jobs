@@ -1,7 +1,4 @@
 {
-  "https://research.google/blog/supercharging-transformer-residual-connections/": "2026-11-28",
-  "https://xinyadu.github.io/blog/claude-code-sabotage.html": "2026-11-29",
-  "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/": "2026-11-29",
   "https://twitter.com/AndrewCurran_/status/2127127873802911864": "2026-11-30",
   "https://simonwillison.net/2026/Nov/29/lennys-podcast/": "2026-11-30",
   "https://simonwillison.net/2026/Nov/27/datasette-charts/": "2026-11-30",
@@ -38,5 +35,12 @@
   "https://simonwillison.net/2026/Dec/11/gpt-63-astra/": "2026-12-12",
   "https://simonwillison.net/2026/Dec/9/datasette-llama-server/": "2026-12-12",
   "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/": "2026-12-12",
-  "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/": "2026-12-12"
+  "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/": "2026-12-12",
+  "https://openai.com/index/introducing-gpt-6-3-astra": "2026-12-14",
+  "https://api-docs.deepseek.com/zh-cn/updates/": "2026-12-14",
+  "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/": "2026-12-14",
+  "https://github.com/skillland-io/skill-validator": "2026-12-14",
+  "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models": "2026-12-14",
+  "https://simonwillison.net/2026/Dec/13/shot-scraper-video/": "2026-12-14",
+  "https://simonwillison.net/2026/Dec/11/datasette-graphql/": "2026-12-14"
 }
