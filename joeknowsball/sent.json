@@ -1,10 +1,4 @@
 {
-  "https://github.com/MiniMax-AI/MiniMax-M4": "2026-12-04",
-  "https://simonwillison.net/2026/Dec/1/ty/": "2026-12-04",
-  "https://openeurollm.eu/blog/prelude-announcement": "2026-12-04",
-  "https://github.com/NebuSec/ArtexPot": "2026-12-04",
-  "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/": "2026-12-04",
-  "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090": "2026-12-04",
   "https://andonlabs.com/evals/mmm-bench": "2026-12-05",
   "https://echo.ls/dots-cwc/": "2026-12-05",
   "https://openai.com/index/how-we-measure-alignment": "2026-12-05",
@@ -52,5 +46,11 @@
   "https://www.anthropic.com/conjectures": "2026-12-18",
   "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/": "2026-12-18",
   "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/": "2026-12-18",
-  "https://simonwillison.net/2026/Dec/16/datasette-enrichments/": "2026-12-18"
+  "https://simonwillison.net/2026/Dec/16/datasette-enrichments/": "2026-12-18",
+  "https://openai.com/index/introducing-gpt-live-1-2": "2026-12-19",
+  "https://openai.com/index/how-we-built-intelligent-ui": "2026-12-19",
+  "https://openai.com/index/human-oversight-of-ai-research": "2026-12-19",
+  "https://openai.com/index/faster-inference-with-etched": "2026-12-19",
+  "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/": "2026-12-19",
+  "https://simonwillison.net/2026/Dec/18/search-open-data-portals/": "2026-12-19"
 }
