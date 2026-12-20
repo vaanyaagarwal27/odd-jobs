@@ -1,10 +1,4 @@
 {
-  "https://andonlabs.com/evals/mmm-bench": "2026-12-05",
-  "https://echo.ls/dots-cwc/": "2026-12-05",
-  "https://openai.com/index/how-we-measure-alignment": "2026-12-05",
-  "https://spectrum.ieee.org/anthropic-ipo-security": "2026-12-05",
-  "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier": "2026-12-05",
-  "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/": "2026-12-05",
   "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory": "2026-12-06",
   "https://mistral.ai/products/vibe/": "2026-12-06",
   "https://www.anthropic.com/news/joint-statement-cryptography": "2026-12-06",
@@ -52,5 +46,10 @@
   "https://openai.com/index/human-oversight-of-ai-research": "2026-12-19",
   "https://openai.com/index/faster-inference-with-etched": "2026-12-19",
   "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/": "2026-12-19",
-  "https://simonwillison.net/2026/Dec/18/search-open-data-portals/": "2026-12-19"
+  "https://simonwillison.net/2026/Dec/18/search-open-data-portals/": "2026-12-19",
+  "https://compute.cheap/models/deepseek-v4-1-flash": "2026-12-20",
+  "https://simonwillison.net/2026/Dec/18/ijson-pyodide/": "2026-12-20",
+  "https://simonwillison.net/2026/Dec/17/datasette-paper/": "2026-12-20",
+  "https://simonwillison.net/2026/Dec/18/hang-xu/": "2026-12-20",
+  "https://simonwillison.net/2026/Dec/19/datasette-io/": "2026-12-20"
 }
