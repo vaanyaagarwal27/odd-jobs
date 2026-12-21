@@ -1,10 +1,4 @@
 {
-  "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory": "2026-12-06",
-  "https://mistral.ai/products/vibe/": "2026-12-06",
-  "https://www.anthropic.com/news/joint-statement-cryptography": "2026-12-06",
-  "https://microsoft.ai/news/mai-transcribe-2-5/": "2026-12-06",
-  "https://simonwillison.net/2026/Dec/5/datasette-agent/": "2026-12-06",
-  "https://simonwillison.net/2026/Dec/5/datasette-llm/": "2026-12-06",
   "https://cohere.com/blog/transcribe-2": "2026-12-08",
   "https://simonwillison.net/2026/Dec/7/transcribe-2/": "2026-12-08",
   "https://www.theunwindai.com/p/make-your-website-searchable-by-ai-agents": "2026-12-08",
@@ -51,5 +45,9 @@
   "https://simonwillison.net/2026/Dec/18/ijson-pyodide/": "2026-12-20",
   "https://simonwillison.net/2026/Dec/17/datasette-paper/": "2026-12-20",
   "https://simonwillison.net/2026/Dec/18/hang-xu/": "2026-12-20",
-  "https://simonwillison.net/2026/Dec/19/datasette-io/": "2026-12-20"
+  "https://simonwillison.net/2026/Dec/19/datasette-io/": "2026-12-20",
+  "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html": "2026-12-21",
+  "https://github.com/wojfil/iskierka": "2026-12-21",
+  "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/": "2026-12-21",
+  "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/": "2026-12-21"
 }
