@@ -1,9 +1,4 @@
 {
-  "https://cohere.com/blog/transcribe-2": "2026-12-08",
-  "https://simonwillison.net/2026/Dec/7/transcribe-2/": "2026-12-08",
-  "https://www.theunwindai.com/p/make-your-website-searchable-by-ai-agents": "2026-12-08",
-  "https://simonwillison.net/2026/Dec/7/llm-ui-smells/": "2026-12-08",
-  "https://simonwillison.net/2026/Dec/7/llm/": "2026-12-08",
   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/": "2026-12-11",
   "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/": "2026-12-11",
   "https://simonwillison.net/2026/Dec/9/running-local-llms/": "2026-12-11",
@@ -55,5 +50,7 @@
   "https://mesmer.tools/free-tools/tts-generator": "2026-12-22",
   "https://www.kimi.ai/blog/kimi-k3-2-flash": "2026-12-22",
   "https://openai.com/index/introducing-gpt-6-2-cyber": "2026-12-22",
-  "https://github.com/day50-dev/unrefuse": "2026-12-22"
+  "https://github.com/day50-dev/unrefuse": "2026-12-22",
+  "https://simonwillison.net/2026/Dec/21/claude-5-6/": "2026-12-23",
+  "https://simonwillison.net/2026/Dec/21/artificial-analysis/": "2026-12-23"
 }
