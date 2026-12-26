@@ -1,11 +1,4 @@
 {
-  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/": "2026-12-11",
-  "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/": "2026-12-11",
-  "https://simonwillison.net/2026/Dec/9/running-local-llms/": "2026-12-11",
-  "https://simonwillison.net/2026/Dec/8/earshot/": "2026-12-11",
-  "https://twitter.com/echinaceous/status/2130878499208724658": "2026-12-11",
-  "https://openface.co/": "2026-12-11",
-  "https://simonwillison.net/2026/Dec/8/anthropic/": "2026-12-11",
   "https://simonwillison.net/2026/Dec/11/gpt-63-astra/": "2026-12-12",
   "https://simonwillison.net/2026/Dec/9/datasette-llama-server/": "2026-12-12",
   "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/": "2026-12-12",
@@ -58,5 +51,10 @@
   "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0": "2026-12-25",
   "https://simonwillison.net/2026/Dec/23/boris-cherny/": "2026-12-25",
   "https://simonwillison.net/2026/Dec/22/llm-anthropic/": "2026-12-25",
-  "https://openai.com/index/surprising-agent-behavior-in-eim1": "2026-12-25"
+  "https://openai.com/index/surprising-agent-behavior-in-eim1": "2026-12-25",
+  "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/": "2026-12-26",
+  "https://github.com/Tencent-Hunyuan/Hy4.1-flash": "2026-12-26",
+  "https://twitter.com/_sholtodouglas/status/2136543791209455758": "2026-12-26",
+  "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms": "2026-12-26",
+  "https://docs.inference.coop/": "2026-12-26"
 }
