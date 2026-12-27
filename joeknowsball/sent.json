@@ -1,8 +1,4 @@
 {
-  "https://simonwillison.net/2026/Dec/11/gpt-63-astra/": "2026-12-12",
-  "https://simonwillison.net/2026/Dec/9/datasette-llama-server/": "2026-12-12",
-  "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/": "2026-12-12",
-  "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/": "2026-12-12",
   "https://openai.com/index/introducing-gpt-6-3-astra": "2026-12-14",
   "https://api-docs.deepseek.com/zh-cn/updates/": "2026-12-14",
   "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/": "2026-12-14",
@@ -56,5 +52,9 @@
   "https://github.com/Tencent-Hunyuan/Hy4.1-flash": "2026-12-26",
   "https://twitter.com/_sholtodouglas/status/2136543791209455758": "2026-12-26",
   "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms": "2026-12-26",
-  "https://docs.inference.coop/": "2026-12-26"
+  "https://docs.inference.coop/": "2026-12-26",
+  "https://epoch.ai/data-insights/laptop-open-models-eci-gap": "2026-12-27",
+  "https://www.theunwindai.com/p/theo-built-an-os-for-his-agents-and-said-it-s-not-for-you-i-tested-it-anyway": "2026-12-27",
+  "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/": "2026-12-27",
+  "https://simonwillison.net/2026/Dec/26/sholto-douglas/": "2026-12-27"
 }
