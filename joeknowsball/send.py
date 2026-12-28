@@ -110,7 +110,7 @@ try:
     n = len(all_stories)
     pick_prompt = (
         f"{soul}\n\nHere are today's {n} stories:\n{numbered}\n\n"
-        f"Return ONLY a JSON array of the numbers (1-{n}) of up to 7 stories worth covering today, "
+        f"Return ONLY a JSON array of the numbers (1-{n}) of the one story worth covering today, "
         "most important first. Return [] if none qualify."
     )
 
