@@ -1,11 +1,4 @@
 {
-  "https://openai.com/index/introducing-gpt-6-3-astra": "2026-12-14",
-  "https://api-docs.deepseek.com/zh-cn/updates/": "2026-12-14",
-  "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/": "2026-12-14",
-  "https://github.com/skillland-io/skill-validator": "2026-12-14",
-  "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models": "2026-12-14",
-  "https://simonwillison.net/2026/Dec/13/shot-scraper-video/": "2026-12-14",
-  "https://simonwillison.net/2026/Dec/11/datasette-graphql/": "2026-12-14",
   "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/": "2026-12-16",
   "https://openai.com/index/meet-skydive": "2026-12-16",
   "https://twitter.com/ArtificialAnlys/status/2133008110524805444": "2026-12-16",
@@ -63,5 +56,6 @@
   "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/": "2026-12-28",
   "http://chunkofcoal.com/posts/gpu-json/": "2026-12-28",
   "https://simonwillison.net/2026/Dec/27/hn-51072289/": "2026-12-28",
-  "https://fastapi.tiangolo.com/tutorial/mcp/": "2026-12-28"
+  "https://fastapi.tiangolo.com/tutorial/mcp/": "2026-12-28",
+  "https://github.com/simeronAI/marlin": "2026-12-30"
 }
