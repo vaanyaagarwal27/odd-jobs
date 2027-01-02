@@ -1,10 +1,4 @@
 {
-  "https://mistral.ai/news/mistral-5/": "2026-12-18",
-  "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/": "2026-12-18",
-  "https://www.anthropic.com/conjectures": "2026-12-18",
-  "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/": "2026-12-18",
-  "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/": "2026-12-18",
-  "https://simonwillison.net/2026/Dec/16/datasette-enrichments/": "2026-12-18",
   "https://openai.com/index/introducing-gpt-live-1-2": "2026-12-19",
   "https://openai.com/index/how-we-built-intelligent-ui": "2026-12-19",
   "https://openai.com/index/human-oversight-of-ai-research": "2026-12-19",
@@ -52,5 +46,6 @@
   "https://fastapi.tiangolo.com/tutorial/mcp/": "2026-12-28",
   "https://github.com/simeronAI/marlin": "2026-12-30",
   "https://www.theunwindai.com/p/small-ai-models-vs-chat-box": "2026-12-31",
-  "https://simonwillison.net/2026/Dec/31/grok-5-river-1/": "2027-01-01"
+  "https://simonwillison.net/2026/Dec/31/grok-5-river-1/": "2027-01-01",
+  "https://www.theunwindai.com/p/telegram-tinyasr-vs-small-speech-models": "2027-01-02"
 }
